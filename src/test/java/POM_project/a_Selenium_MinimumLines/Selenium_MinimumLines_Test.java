@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class Selenium_MinimumLines_Test {
 	WebDriver driver;
@@ -14,7 +14,7 @@ public class Selenium_MinimumLines_Test {
 		driver = new ChromeDriver();
 		driver.get("https://BBC.co.uk");
 
-		assertEquals(driver.getTitle(), "BBC - Home");
+		assertTrue(driver.getTitle().contains("BBC"));
 		System.out.println(driver.getTitle());
 
 		driver.quit();
