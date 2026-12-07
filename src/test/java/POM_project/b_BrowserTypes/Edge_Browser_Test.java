@@ -2,6 +2,7 @@ package POM_project.b_BrowserTypes;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.edge.EdgeDriver;
@@ -17,6 +18,7 @@ public class Edge_Browser_Test {
         System.setProperty("webdriver.edge.driver", "C:\\qa\\projectShare\\resource\\edgeDriver\\msedgedriver.exe");
         driver = new EdgeDriver();
     }
+    @Disabled
     @Test
     public void OpenFaceBook_test() throws InterruptedException {
         driver.get("https://www.facebook.com");

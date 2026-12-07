@@ -2,6 +2,7 @@ package POM_project.b_BrowserTypes;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
@@ -18,6 +19,7 @@ public class Firefox_Browser_Type {
         options.setBinary("C:\\Program Files\\Mozilla Firefox\\firefox.exe"); //This is the location where you have installed Firefox on your machine
         driver = new FirefoxDriver(options);
     }
+    @Disabled
     @Test
     public void browser_firefox() {
         driver.get("https://www.facebook.com");

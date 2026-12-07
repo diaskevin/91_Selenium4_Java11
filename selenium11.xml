@@ -2,9 +2,9 @@
 <!DOCTYPE log SYSTEM "logger.dtd">
 <log>
 <record>
-  <date>2026-11-29T18:13:32.824414500Z</date>
-  <millis>1795976012824</millis>
-  <nanos>414500</nanos>
+  <date>2026-12-07T13:11:30.303959600Z</date>
+  <millis>1796649090303</millis>
+  <nanos>959600</nanos>
   <sequence>4</sequence>
   <logger>My_Test_log</logger>
   <level>WARNING</level>
@@ -14,9 +14,9 @@
   <message>this is a warning</message>
 </record>
 <record>
-  <date>2026-11-29T18:13:32.828413300Z</date>
-  <millis>1795976012828</millis>
-  <nanos>413300</nanos>
+  <date>2026-12-07T13:11:30.310540200Z</date>
+  <millis>1796649090310</millis>
+  <nanos>540200</nanos>
   <sequence>5</sequence>
   <logger>My_Test_log</logger>
   <level>INFO</level>
@@ -26,9 +26,9 @@
   <message>this is useful information</message>
 </record>
 <record>
-  <date>2026-11-29T18:13:32.829412800Z</date>
-  <millis>1795976012829</millis>
-  <nanos>412800</nanos>
+  <date>2026-12-07T13:11:30.311537900Z</date>
+  <millis>1796649090311</millis>
+  <nanos>537900</nanos>
   <sequence>6</sequence>
   <logger>My_Test_log</logger>
   <level>FINE</level>
