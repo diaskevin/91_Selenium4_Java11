@@ -1,9 +1,9 @@
 package POM_project.e_Junit5.a_StaticBeforeAnnotation;
 
-import org.junit.After;
-import org.junit.Before;
-import org.junit.Test;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Disabled;
+import org.junit.jupiter.api.Test;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -14,7 +14,7 @@ public class cookieAccept_Test {
 
     WebDriver driver;
     // //ERR 'is' requires a library import, but not sure which to pick  (is)
-    @Before
+    @BeforeEach
     public void setup() {
         System.setProperty("webdriver.chrome.driver",  "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");
         driver = new ChromeDriver();
@@ -30,7 +30,7 @@ public class cookieAccept_Test {
         System.out.println(url);
         //Assert.assertEquals(url ,"G   oogle");
     }
-    @After
+    @AfterEach
     public void close() {
         driver.quit();
     }
