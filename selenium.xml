@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2024-09-23T18:51:52.704555300Z</date>
+  <millis>1727117512704</millis>
+  <nanos>555300</nanos>
+  <sequence>0</sequence>
+  <logger>q_logging</logger>
+  <level>WARNING</level>
+  <class>POM_project.c_JavaMethods.logHandler.Logger_Test</class>
+  <method>logging_test</method>
+  <thread>1</thread>
+  <message>this is a warning</message>
+</record>
+<record>
+  <date>2024-09-23T18:51:52.757413600Z</date>
+  <millis>1727117512757</millis>
+  <nanos>413600</nanos>
+  <sequence>1</sequence>
+  <logger>q_logging</logger>
+  <level>INFO</level>
+  <class>POM_project.c_JavaMethods.logHandler.Logger_Test</class>
+  <method>logging_test</method>
+  <thread>1</thread>
+  <message>this is useful information</message>
+</record>
+<record>
+  <date>2024-09-23T18:51:52.759412100Z</date>
+  <millis>1727117512759</millis>
+  <nanos>412100</nanos>
+  <sequence>2</sequence>
+  <logger>q_logging</logger>
+  <level>FINE</level>
+  <class>POM_project.c_JavaMethods.logHandler.Logger_Test</class>
+  <method>logging_test</method>
+  <thread>1</thread>
+  <message>this is detailed debug information</message>
+</record>
+</log>

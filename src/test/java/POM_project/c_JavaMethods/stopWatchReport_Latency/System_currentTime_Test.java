@@ -1,0 +1,24 @@
+package POM_project.c_JavaMethods.stopWatchReport_Latency;
+
+import org.junit.jupiter.api.Test;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class System_currentTime_Test {
+    WebDriver driver;
+    @Test
+    public void GooglePage_test() {
+        System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");
+        driver = new ChromeDriver();
+
+        long start = System.currentTimeMillis();
+        driver.get("http://google.com");
+        String title = driver.getTitle();
+        System.out.println("Browser title: " +title);
+        long end = System.currentTimeMillis();
+
+        System.out.println("Time: " + (end - start) + " ms");
+
+        driver.quit();
+    }
+}

@@ -1,0 +1,21 @@
+Configure the host machine running the test (Local) & (Remote):
+LOCAL machine config: Confirm Framework baseline versions
+  1) Readme Config to identify OS & Java version installed on device device infrastructure
+        VERIFY device: Configured with OS correct version
+        VERIFY device: Configured with Java version as per device
+        VERIFY device: Environmental Variables are configured on host device (BIN, LIB & CLASSPATH)
+        VERIFY IDE (if appicable): Configured with correct OS & Java versions installed on host device
+        VERIFY IDE (if appicable): Configured with plug-in versions as stated in Readme Convention
+  2) POM identify configuration of dependencies versions
+        VERIFY Selenium Version installed (as per Readme)
+        VERIFY Junit version and resources (Jupiter_api, platform, vintage)
+        VERIFY Hamcrest resouces libraries (Core 'Is' CoreMatchers 'is')
+  3) Check IDE plug-in installed
+      VERIFY IDE is configured with plug-in versions as stated in Readme Convention
+      VERIFY the project 'module settings' has the source of both 'main' & 'test' identified
+      VERIFY IntelliSense can list 'methods' of all imports
+      VERIFY Observe Import at 'Class' level and at 'Static method' level with any changed red-lining
+REMOTE machine config: Confirm Convention Framework baseline
+  1) Check Framework baseline versions are update on GoogleDrive_qa_artifactory-direct
+         See GITHUB_ACTIONS_GUIDE.md:
+             https://github.com/diaskevin/99_ClientSites_GitActions/blob/main/README.md

@@ -1,0 +1,14 @@
+MAC Tips:
+General MAC Tipas:
+    Finder: Click Desktop and double click window title 'Desktop - local' to view Desktop items
+    Finder: Use above and goto Macbook Pro and observe Two HD's
+    Chromedriver is located in 'Machintosh HD' and not in 'Machintosh HD Data'
+    Chromedriver is located at 'Machintosh HD' usr/local/bin (older version stored in 'archive folder)
+    Repo name starting with '97_MAC...' has been created for MAC runner repositories
+
+Configuration required to Artifactory
+    1) Selenium MAC version
+    2) driver locations etc... (State this on Readme)
+    3) Terminal        Use Terminal for 'git clone' at folder (desktop/Repo)
+    4) Dirty Repo      Comment-out SystemSet
+    5) If necessary    Download latest version of ChromeDriver for Mac and paste in usr/local/bin

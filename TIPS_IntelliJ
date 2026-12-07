@@ -1,0 +1,62 @@
+SEARCH INTELLIJ
+1. To Search for the URL In IntelliJ:
+        press: Ctrl + Shift + F     
+            In the search bar, enter the URL you want to find.
+            Press Enter to start the search.
+            Review the search results in the new tab that opens.
+            Tick 'Open Results in new tab'
+            Click 'Open in Find Window'
+            Click on the desired result to navigate to the tests specific line of code containing the URL.
+
+2. Add a breakpoint to WebDriver creation
+            Search for: Java new ChromeDriver()
+            Place a breakpoint there and run debugger
+            Debugger Call stack will show the sequence of method calls that led to the creation of the ChromeDriver instance.
+                This will help you understand which step exactly:
+                    1) Created the browser
+                    2) Opened the URL
+3. IntelliJ Debugging:
+    See: https://www.jetbrains.com/help/idea/debugging-your-first-java-application.html
+	    In Class, click left navigation border to add breakpoints.
+	        Right Click 'Dubug' (instead of Run).
+	    On Breakpoint, if required, right click Evaluate Expression, Expression.
+		    F8 Move to next line
+		    F9 Move to next breakpoint
+
+4. IntelliJ Build
+	Java version       Open Module Setting
+    				Set Java version in the following places:
+		     			Project Settings: Project- SDK
+                                        Project Settings: Project- Language Level
+                                        Project Settings: Modules- Language Level
+                                        Platform Settings: SDK's
+    			   Module Sources:    Verify only ONE module
+                                               (or else delete the project .IDEA file using Windows Explorer)
+                           Module Sources:    Verify three present (src, out, .Idea)
+						OUT folder           used for Output
+    						TARGET folder        used for Output
+						.IML                 Dont delete this one
+    			   mvn clean test      Verify Targer is present before but not after running 'mvn clean test'
+
+5. Git Ignore
+
+IntelliJ General:
+1) To find documentation of class: Ctrl click blue highlight to view library super classes & Navigator icon in Project pane.
+2) To find test by name in the console result window (Ctrl then click- Blue underline).
+3) To find a displayed test on the Tree, click Cross-hair icon.
+4) On top menu 'GIT' can view the upstream GitHub repo of local project.
+5) Red errors are shown at top of page and right side (review before committing).
+6) Commit can be roll backed.
+7) Use @Disabled for Classes that are not required for the current run.
+8) Create a DUFF folder for classes that do not compile or are work in progress.
+9) If you miss 'Add to Git' wehen moving a class, then class clour is red.
+10) For imports, Hover 'More Actions' to add dependency, then do imports.
+11) Commit can be roll backed.
+12) IntelliJ Navigation:
+                    Cross Hair icon    View class on project tree
+                    Ctrl F12           Navigate file structure
+                    Enter or F4        Select file or element, then Enter or F4, to view content
+13) When opening a file that is cloned to a folder, use NEW/OPEN EXISTING (.IDEA file)
+14) BEFORE commit, Use GIT icon on left nav and '>>' (for two window compare / pick and choose)
+15) 'Ctrl /' for block UNCOMMEMT & COMMENT
+16) 'Module' should only have ONE present (or Delete all and rebuild project)

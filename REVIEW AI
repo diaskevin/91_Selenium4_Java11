@@ -1,0 +1,69 @@
+Use GitHub_Copilot to create MOCK website with generated HTML (pages & elements) for each test in this chapter:
+    Start by creating an `index.html` file
+    Each test represented by pages & elements
+
+Copilot
+            https://plugins.jetbrains.com/plugin/17718-github-copilot--your-ai-pair-programmer
+                1) Ch01-03 min run with issues
+                2) Ch04-10 min run with issues
+
+                CH01 VERIFY Jamies GitHuB Actions runner
+                CH01 VERIFY GitHuB Workflow runner (How do I get a cheap cloud VM's to load ISO's)
+                CH01 VERIFY GitHub Copilot on IntelliJ for Intellisense & Code_Review
+                CH01 VERIFY GitHub Copilot on IntelliJ Chat
+                CH01 VERIFY GitHub Copilot on IntelliJ for Vibe code creation in project
+                CH01 VERIFY GitHub Copilot on IntelliJ for Vibe code creation action test run (permissions granted)
+                CH01 VERIFY GitHub Copilot on IntelliJ for Vibe code push (post creation & test)
+                CH01 VERIFY GitHub Copilot on IntelliJ for Vibe Prompt itterative development
+                CH01 VERIFY Google Anti-gravity HOW
+                CH01 VERIFY VERIFY Google Antigravity WHY (GitHub Actions POM.xml as the same) & OTHER CHANGES
+                CH01 VERIFY GitHub Issues
+                CH01 VERIFY Run Scheduled run in Cloud
+
+                CH01 VALIDATE By Heart writing of minimium coverage of Selenium4 class.api
+                    CH01 Verify Readme to confirm that 'Selenium' should never be run at MAIN
+                    CH01 Verify reliability of TotalJobs (Firefox is unreliable but runs, Chrome does not run. Threadsleep helped, but didnt fully cure)
+                    CH01 Verify running LoginTest- TotalJobs with GetterSetter for UserID & PASSWORD
+                    CH01 Verify find a version where Amazon UK ran with .get(0)
+                    CH01 Verify Selenium QUIT Vs CLOSE
+                CH01 Validate Selenium funtionality of WebDriver interface,
+                CH01 Validate Selenium funtionality for class Remotedriver
+
+                CH01 Jamie: GitHuB Actions runner
+                CH01 Jamie: GitHuB Workflow runner (How do I get a cheap cloud VM's to load ISO's)
+                CH01 GitHub Copilot on IntelliJ for Intellisense & Code_Review
+                CH01 GitHub Copilot on IntelliJ Chat
+                CH01 GitHub Copilot on IntelliJ for Vibe code creation in project
+                CH01 GitHub Copilot on IntelliJ for Vibe code creation action test run (permissions granted)
+                CH01 GitHub Copilot on IntelliJ for Vibe code push (post creation & test)
+                CH01 Jamie: Google Antigravity HOW
+                CH01 Jamie: Google Antigravity WHY (GitHub Actions POM.xml as the same) & OTHER CHANGES
+                CH01 Kevin: Run Ch02 from HP_Family
+                CH01 Kevin: Push Ch02 from HP_Family (Client Sites in New Duff Folder)
+                CH01 Kevin: Push ClientSites to new ch90s and run as GitHub Actions
+                CH01 GitHub Defects
+                CH01 Run on HP_Family
+                CH01 Run on HP_LAPTOP
+                CJ01 Run on MAC_runner
+                CH01 Run on GitHub Actions
+                CH01 Run on GitHub in CloudVM
+                CH01 Run Scheduled run in Cloud
+                CH01 Rub on Physcial_VM ISO builds in Cloud / Desktop_PC
+
+                CH01 VALIDATE By Heart writing of minimium coverage of Selenium4 class.api
+                CH01 Verify Readme to confirm that 'Selenium' should never be run at MAIN
+                CH01 Verify reliability of TotalJobs (Firefox is unreliable but runs, Chrome does not run. Threadsleep helped, but didnt fully cure)
+                CH01 Verify running LoginTest- TotalJobs with GetterSetter for UserID & PASSWORD
+                CH01 Verify find a version where Amazon UK ran with .get(0)
+                CH01 Verify Selenium QUIT Vs CLOSE
+                CH01 Validate Selenium funtionality of WebDriver interface,
+                CH01 Validate Selenium funtionality for class Remotedriver
+                CH01 Validate Selenium funtionality for class ChroniumDriver
+                CH01 Validate Selenium funtionality for class Chromedriver
+                CH02 Validate Selenium user-activity on browser
+               	CH01 Validate Selenium funtionality for class ChroniumDriver
+               	CH01 Validate Selenium funtionality for class Chromedriver
+               	CH02 Validate Selenium user-activity on browser
+
+
+

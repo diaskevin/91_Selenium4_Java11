@@ -1,0 +1,11 @@
+Maven POM project Tips:
+1) Always open a Project by selecting the POM.xml file
+2) Check POM is baselined with the correct versions of standard apps.
+3) POM_Baseline Tips: Create a Main reusable 'Module' for the chapter projects
+3) Add baseline GitIgnore (saved in Artifactory).
+4) Always 'maven clean' observe Target folder disappears.
+5) Always 'Build / Rebuild module' before running project- right click on project to build.
+6) POM comment-out (Ctrl /).
+7) The Baseline POM was created (from Copy/Paste project) using More_Actions (Search for dependencies' & 'Add Maven dependency').
+8) To create a Baseline POM, copy Ch01 POM sections (<Properties> <Build> <Dependencies>).
+9) After changing a POM, run click Maven icon to refresh before running project.

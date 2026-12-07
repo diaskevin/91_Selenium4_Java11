@@ -1,0 +1,39 @@
+name: Java Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+
+      - name: Install Chrome and ChromeDriver
+        uses: browser-actions/setup-chrome@v2
+        with:
+          chrome-version: stable
+          install-chromedriver: true
+
+      - name: Create chromedriver folder
+        run: mkdir C:\qa\projectShare\resource\chromedriver
+
+      - name: Copy ChromeDriver
+        shell: pwsh
+        run: |
+          $driver = (Get-Command chromedriver).Source
+          Copy-Item $driver "C:\qa\projectShare\resource\chromedriver\chromedriver.exe"
+
+      - name: Verify ChromeDriver
+        run: C:\qa\projectShare\resource\chromedriver\chromedriver.exe --version
+
+      - name: Run tests
+        run: mvn test

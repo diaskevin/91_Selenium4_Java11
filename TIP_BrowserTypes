@@ -1,0 +1,7 @@
+Browser_Type Tip:
+
+1) Firefox needs a FirefoxOptions.setBinary to locate the Firefox.exe location
+	Depreciate Browser_Types:
+
+
+

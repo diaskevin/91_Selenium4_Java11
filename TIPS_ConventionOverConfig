@@ -1,0 +1,56 @@
+CONVENTION VS CONFIGURATION
+  
+Convention over Configuration (CoC) is the ideal design paradigm for modern test automation frameworks
+It directly achieves the goal of writing less boilerplate setup and reducing long-term maintenance
+    Convention:     Adopting standard project structures, naming patterns and framework defaults
+    Configuration:  Defined custom behaviour, environments or execution settings 
+                        e.g. browser type, grid URL, environment URL, timeout values
+                                defined explicitly in external files (XML, JSON, or YAML).  
+
+This is exactly the principle used by test automation frameworks:
+    Maven
+    JUnit 5 & TestNG
+    GitHub Actions
+    Spring Boot
+    Jenkins Pipelines
+
+CONVENTION:
+    A convention is an agreed way of doing things that tools and teams assume by default
+        Examples:
+            Test classes are stored under /src/test/java
+            Test files end with *Test.java
+            Page Objects are in a /pages package
+            Test data is stored in a /resources/testdata folder
+            Git branches follow a naming convention such as feature/* or test/*
+            Because everyone follows the convention, frameworks can automatically find tests, reports, configurations and resources.
+                Example:
+                        public class LoginTest {
+                        @Test
+                        public void validLogin_test() {
+                        }
+                        }
+                Maven Surefire will automatically discover and execute LoginTest because it follows the naming convention.
+
+CONFIGURATION
+    Configuration is where you explicitly tell the tool what to do rather than relying on defaults.
+        Examples:
+            Specifying browser type in a config file
+            Defining environment URLs
+            Setting timeout values
+            Declaring custom test execution suites
+            Configuring CI/CD pipeline parameters
+                Example:
+                        <configuration>
+                            <includes>
+                                <include>**/*Login*.java</include>
+                            </includes>
+                        </configuration>
+                Here you're instructing Maven exactly which tests to run rather than letting it follow the default convention.
+
+In a Selenium Framework
+    CONVENTION	                            CONFIGURATION
+    Tests in /src/test/java	                Browser = Chrome
+    TestNG XML named testng.xml	            Grid URL
+    Page Objects under /pages	            Environment URL
+    Standard package structure	            Timeout values
+    Naming tests *Test.java	                Parallel thread count

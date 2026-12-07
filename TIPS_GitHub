@@ -1,0 +1,22 @@
+GitHub Tips:
+
+General: 
+	1) Before PULL, do a local commit
+	2) GitHub commands: Windows keyboard key 'R' to open cmd.
+			Cmd: git clone, pull, push, rebase.
+			Cmd: git status, then add, then git status.
+
+Clone edit and push to new origin:
+	1) When changing a repo name, verify POM Artefact Name is alo changed.
+	2) Note that Repo created on a local machine can be added to a newly created GitHub repository.
+	3) Note that a Clone project, can be edited and pushed to newly created GitHub project, but first remove origin, then add new origin, the branch and push (See Ch11 Repo Management ReadMe).
+		git remote show origin        
+		git remote remove origin
+        git remote add origin git@github.com:<<newly_create_GitHub_repo>>.git
+	    git branch -M main
+	    git push -u origin main
+			Then view  
+				git show-branch
+				git remote -v
+		  		origin  https://github.com/diaskevin/92_Selenium4_GitActions.git (fetch)
+		  		origin  https://github.com/diaskevin/92_Selenium4_GitActions.git (push)

@@ -1,0 +1,54 @@
+Chapters & Stages:-
+
+Stages: RakeshNailed(Ch01-10), Infrastructure(Ch11-13), Maturity(Ch14-16), CICD(CH17-19), AI(Ch20-29), Runners(CH90-91)
+        The order for completion is:
+        CH01-03 running with Issues & WIP and a CH90s runner if required
+
+        CH20-29 (GitHub_Actions)
+        CH20-29 (VIBE_AntiGravity)
+        CH20-29 (MCP_healing)
+
+        Ch01-10 Rakesh Nailed: running with Issues & WIP and a CH90s runner if required
+        CH1-10  Issues & WIP resolved
+        ------------------------------------------------------------------------------------
+        Runners(CH90-91)
+        Maturity(Ch14-16)
+        CICD(CH17-19)
+        AI(Ch20-29),
+        Infrastructure(Ch11-13)
+        ------------------------------------------------------------------------------------
+Chapters
+        CH00_Java Basics:
+
+        CH01_Selenium Basics: Simple Legacy with minimum lines & multiple browsers
+
+        CH02_Selenium4 coverage
+            The aim of this project is to provide a local runner for selenium 4 coverage:
+                https://www.selenium.dev/
+                https://www.javadoc.io/doc/org.seleniumhq.selenium/selenium-api/3.141.59/index.html
+        Ch03_Helpers
+            BrowserTypes
+            ChromeDriver
+            Cookie Accept (Local & Remote)
+            @BEFORE/AFTER Hooks
+        Ch04 Elements
+            Element Selection (CSS, XPath, ID, Class, Name, TagName, LinkText, PartialLinkText)
+            Elements_ancestors
+            Page Object Model (POM)
+        Ch05 DataDriven (DDT)
+                CSV
+                Excel
+                TestNG DataProvider
+        Ch99 RunnerDemo1 Client_Sites
+            The aim of this project is to provide a GitHub Actions runner for public facing Client Site urls:
+                Headless running of tests in the cloud
+                Central results reporting (email Results & logging & stack trace)
+        Ch98 Extensibility (MAC and Browsers)
+        Ch97 Legacy (Selenium3)
+        Ch96_
+        Ch95_
+        Ch94_
+        Ch93_    Runner extract Ch03
+        Ch92_ Runner extract Ch02
+        Ch91_ Runner extract Ch01
+        Ch90_
