@@ -1,4 +1,4 @@
-name: Java Tests
+name: Java11 Tests
 
 on:
   push:
