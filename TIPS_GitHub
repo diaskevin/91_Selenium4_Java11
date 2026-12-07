@@ -7,7 +7,7 @@ General:
 			Cmd: git status, then add, then git status.
 
 Clone edit and push to new origin:
-	1) When changing a repo name, verify POM Artefact Name is alo changed.
+	1) When changing a repo name, verify POM Artefact Name is also changed.
 	2) Note that Repo created on a local machine can be added to a newly created GitHub repository.
 	3) Note that a Clone project, can be edited and pushed to newly created GitHub project, but first remove origin, then add new origin, the branch and push (See Ch11 Repo Management ReadMe).
 		git remote show origin        

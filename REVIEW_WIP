@@ -1,10 +1,32 @@
-WIP:
-    @Disabled
-    GitHub_Issues
+Project Objectives
+
+WIP     Investigate how PASS TEST on GitHub Actions completes successfully
+            as NOT yet added headless
+
+WIP     Identify Configuration for legacy java (IntelliJ IDE settings)
+            Need a VM with ONLY Java 11 installed
+        Identify Convention for runner to run across both local and remote GitHub Actions environments
+            Need a VM with ONLY Java 11 installed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     VALIDATE Local Run of Repo ch02 across browsers (Safari & Edge) on one machine
 
-    ######  Run on Infrastructure:
+    Run on Infrastructure:
         Windows_Family
         Windows_Laptop
         Mac
