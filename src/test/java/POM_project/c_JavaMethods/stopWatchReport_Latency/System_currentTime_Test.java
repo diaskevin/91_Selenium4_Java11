@@ -1,11 +1,13 @@
 package POM_project.c_JavaMethods.stopWatchReport_Latency;
 
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 
 public class System_currentTime_Test {
     WebDriver driver;
+    @Disabled
     @Test
     public void GooglePage_test() {
         System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");

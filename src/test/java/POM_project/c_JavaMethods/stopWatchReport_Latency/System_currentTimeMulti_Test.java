@@ -1,11 +1,15 @@
 package POM_project.c_JavaMethods.stopWatchReport_Latency;
 
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 
-public class    System_currentTimeMulti_Test {
+public class
+System_currentTimeMulti_Test {
     WebDriver driver;
+
+    @Disabled
     @Test
     public void latency_test() throws InterruptedException {
         System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");

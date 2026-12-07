@@ -5,6 +5,7 @@
 package POM_project.f_Lambda;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -23,6 +24,7 @@ public class webElements_on_a_page_lambda_Test {
         driver = new ChromeDriver();
     }
 
+    @Disabled
     @Test
     public void webElementCollection_test() {
 

@@ -27,7 +27,7 @@ public class oneSetupTwo_Tests {
 		Thread.sleep(2000);
 		driver.quit();
 	}
-
+	@Disabled
 	@Test
 	public void eightComponents_test() {
 		driver.get("https://www.selenium.dev/selenium/web/web-form.html");

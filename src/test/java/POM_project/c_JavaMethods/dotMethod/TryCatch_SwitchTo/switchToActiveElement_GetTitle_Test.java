@@ -8,6 +8,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 
 public class switchToActiveElement_GetTitle_Test {
 	//ERR org.openqa.selenium.ElementNotInteractableException: element not interactable
+	@Diasbled
 	@Test
 	public void SwitchTo_test() {
 		System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");

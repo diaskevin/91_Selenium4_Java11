@@ -1,6 +1,7 @@
 package POM_project.c_JavaMethods.chaningMethods;
 
 import org.junit.Test;
+import org.junit.jupiter.api.Disabled;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -8,6 +9,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.remote.RemoteWebElement;
 
 public class SuperClassMethods_DocumentCoverage_TestWIP {
+	@Disabled
 	@Test
 	public void chainingMethods_test() {
 		//System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");

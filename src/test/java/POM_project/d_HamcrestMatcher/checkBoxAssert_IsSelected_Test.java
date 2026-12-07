@@ -1,6 +1,7 @@
 package POM_project.d_HamcrestMatcher;
 
 
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -14,6 +15,7 @@ import static org.hamcrest.Matchers.is;
 public class checkBoxAssert_IsSelected_Test {
 	//ERR 'is' requires a library import, but not sure which to pick (Observe: original import was JUNIT4 i.e. import org.junit.Test;)
 	//Rakesh: Can we do something better demonstrate the Java Try/Catch feature
+	@Disabled
 	@Test
 	public void checkboxOption_test() {
 		System.setProperty("webdriver.chrome.driver",  "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");

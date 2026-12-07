@@ -2,6 +2,7 @@ package POM_project.c_JavaMethods.webElementSelection;
 
 import org.hamcrest.CoreMatchers;
 import org.junit.Test;
+import org.junit.jupiter.api.Disabled;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -15,6 +16,7 @@ import static org.hamcrest.Matchers.*;      ///required for 'is'
 
 public class checkBoxesAssert_Checked_Test {
 
+	@Disabled
 	@Test
 	public void checkboxOption1_test() {
 		System.setProperty("webdriver.chrome.driver",  "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");

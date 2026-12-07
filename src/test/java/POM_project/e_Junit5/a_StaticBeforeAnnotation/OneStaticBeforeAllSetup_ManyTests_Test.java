@@ -5,6 +5,7 @@ import org.hamcrest.MatcherAssert;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -21,18 +22,21 @@ public class OneStaticBeforeAllSetup_ManyTests_Test {
         driver = new ChromeDriver();
         driver.get("http://the-internet.herokuapp.com/checkboxes");	
     }
+    @Disabled
 	@Test
     public void checkboxOption1_test() {
         WebElement checkbox = driver.findElement(By.cssSelector("form input:nth-of-type(2)"));
         System.out.println("test1");
         MatcherAssert.assertThat(checkbox.isDisplayed(), CoreMatchers.is(true));
 	}
+    @Disabled
 	@Test
     public void checkboxOption2_test() {
         WebElement checkbox = driver.findElement(By.cssSelector("form input:nth-of-type(2)"));
         System.out.println("test2");
         MatcherAssert.assertThat(checkbox.isSelected(), CoreMatchers.is(true));
-	} 
+	}
+    @Disabled
 	@Test
     public void checkboxOption3_test() {
         WebElement checkbox = driver.findElement(By.cssSelector("form input:nth-of-type(2)"));

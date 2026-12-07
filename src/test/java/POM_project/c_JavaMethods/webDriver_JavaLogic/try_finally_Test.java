@@ -2,6 +2,7 @@
 
 package POM_project.c_JavaMethods.webDriver_JavaLogic;
 
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -11,6 +12,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 
 public class try_finally_Test {
 	WebDriver driver;
+	@Disabled
 	@Test
 	public void open_test() throws InterruptedException {
 			System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");

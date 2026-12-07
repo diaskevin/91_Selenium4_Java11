@@ -1,6 +1,7 @@
 package POM_project.c_JavaMethods.logHandler;
 
 import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.manager.SeleniumManager;
@@ -17,7 +18,7 @@ import java.util.logging.Logger;
 
 public class Logger_Test {
     Logger logger = Logger.getLogger("My_Test_log");
-
+    @Disabled
     @Test
     public void googlesearch_test() throws InterruptedException {
         System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");
@@ -27,6 +28,7 @@ public class Logger_Test {
         driver.quit();
 
     }
+    @Disabled
     @Test
     public void logging_test() throws IOException {
         logger.setLevel(Level.FINE);

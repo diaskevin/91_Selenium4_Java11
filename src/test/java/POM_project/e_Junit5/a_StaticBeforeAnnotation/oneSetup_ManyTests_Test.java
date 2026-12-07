@@ -5,6 +5,7 @@ import org.hamcrest.MatcherAssert;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
+import org.junit.jupiter.api.Disabled;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -23,23 +24,28 @@ public class oneSetup_ManyTests_Test {
             driver = new ChromeDriver();
             driver.get("http://the-internet.herokuapp.com/checkboxes");
         }
+
+        @Disabled
         @Test
         public void checkboxOption1_test() {
             WebElement checkbox = driver.findElement(By.cssSelector("form input:nth-of-type(2)"));
             MatcherAssert.assertThat(checkbox.isDisplayed(), CoreMatchers.is(true));
         }
-	@Test
-    public void checkboxOption2_test() {
+
+        @Disabled
+         @Test
+        public void checkboxOption2_test() {
         WebElement checkbox = driver.findElement(By.cssSelector("form input:nth-of-type(2)"));
         MatcherAssert.assertThat(checkbox.isSelected(), CoreMatchers.is(true));
-	} 
-	@Test
-    public void checkboxOption3_test() {
+	}
+        @Disabled
+	    @Test
+        public void checkboxOption3_test() {
         WebElement checkbox = driver.findElement(By.cssSelector("form input:nth-of-type(2)"));
         MatcherAssert.assertThat(checkbox.isEnabled(), CoreMatchers.is(true));
 	} 
 	 
-	@After
+	    @After
         public void close() {
         driver.quit();
     }

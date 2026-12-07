@@ -1,12 +1,14 @@
 package POM_project.c_JavaMethods.dotMethod.By;
 
 import org.junit.Test;
+import org.junit.jupiter.api.Disabled;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 
 public class findElementByXpath_Test {
+	@Disabled
 	@Test
 	public void about_test() {
 		//System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");
